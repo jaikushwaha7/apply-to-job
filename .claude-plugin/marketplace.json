@@ -10,9 +10,9 @@
   "plugins": [
     {
       "name": "apply-to-job",
-      "source": "./",
+      "source": "./plugin",
       "description": "Prepares a complete, honest, tailored job application up to the submit button.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Jai Kushwaha"
       },

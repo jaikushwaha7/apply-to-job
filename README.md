@@ -4,7 +4,7 @@
 
 <p align="center"><b>Prepares a complete, honest, tailored job application up to the submit button.</b></p>
 
-<p align="center">A plugin for Claude and Claude Code · v1.0.0 · MIT · <a href="TEST_REPORT.md">tested 2026-12-18</a></p>
+<p align="center">A plugin for Claude and Claude Code · v1.0.1 · MIT · <a href="TEST_REPORT.md">tested 2026-12-18</a></p>
 
 ## What it does
 
@@ -67,15 +67,15 @@ On older versions: `/plugin marketplace add jaikushwaha7/apply-to-job`, then `/p
 
 ## Your private Candidate Profile
 
-The skill reads `Jobs/Candidate Profile.md` in your own vault for everything personal: contact details, target themes and weights, hard gates, claim corrections, standard answers and salary bands. Start from [`references/candidate-profile-template.md`](skills/apply-to-job/references/candidate-profile-template.md), or let the skill interview you on first use. **Never commit your filled-in profile to a public repository.**
+The skill reads `Jobs/Candidate Profile.md` in your own vault for everything personal: contact details, target themes and weights, hard gates, claim corrections, standard answers and salary bands. Start from [`references/candidate-profile-template.md`](plugin/skills/apply-to-job/references/candidate-profile-template.md), or let the skill interview you on first use. **Never commit your filled-in profile to a public repository.**
 
 ## What's in this repository
 
 | Path | Purpose |
 |---|---|
-| `.claude-plugin/plugin.json` | Plugin manifest |
+| `plugin/` | The plugin: `.claude-plugin/plugin.json`, `skills/apply-to-job/` (`SKILL.md` and its references), README, license, icon. This is the folder submitted to the Claude directory |
 | `.claude-plugin/marketplace.json` | Lets Claude Code install it straight from this repo |
-| `skills/apply-to-job/` | The skill (`SKILL.md` and its references) |
+
 | `assets/icon.*` | Icon |
 | `docs/documentation.html` | Documentation page |
 | `dist/` | Ready-to-upload packages |
