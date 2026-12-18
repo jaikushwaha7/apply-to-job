@@ -1,0 +1,30 @@
+{
+  "name": "apply-to-job",
+  "owner": {
+    "name": "Jai Kushwaha",
+    "url": "https://github.com/jaikushwaha7"
+  },
+  "metadata": {
+    "description": "Prepares a complete, honest, tailored job application up to the submit button."
+  },
+  "plugins": [
+    {
+      "name": "apply-to-job",
+      "source": "./",
+      "description": "Prepares a complete, honest, tailored job application up to the submit button.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Jai Kushwaha"
+      },
+      "license": "MIT",
+      "keywords": [
+        "jobs",
+        "applications",
+        "cv",
+        "cover-letter",
+        "career"
+      ],
+      "homepage": "https://github.com/jaikushwaha7/apply-to-job"
+    }
+  ]
+}
